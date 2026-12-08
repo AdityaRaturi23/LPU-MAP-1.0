@@ -1,1 +1,1 @@
-# LPU-MAP-1.0
+# lpu-map
